@@ -1,2 +1,1 @@
-- [ ] ABC
-- [x] DEF
+- [ ] Learning to Optimize Join Queries With Deep Reinforcement Learning (https://arxiv.org/abs/1808.03196)

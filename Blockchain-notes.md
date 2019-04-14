@@ -1,0 +1,2 @@
+* An Interview about bitcoin that claims 95% of the reported trade volume is fake: https://www.youtube.com/watch?v=bPA79Swcz7k&t=364s
+* Full Report of the above topic: https://www.sec.gov/comments/sr-nysearca-2019-01/srnysearca201901-5164833-183434.pdf

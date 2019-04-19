@@ -12,6 +12,7 @@ April 19, 2019
 * Paper Link: http://vis.cse.ust.hk/groups/finvis/paper/bitextract.pdf
 * Conference Presentation Video: https://vimeo.com/300472326
 * Demo Video: https://www.youtube.com/watch?v=gVgO03qRAlI
+* Online demo: not found...
 
 Instead of the Bitcoin transaction log, this paper focuses on the **relationship between Bitcoin exchanges**. Given a time period, it shows
 

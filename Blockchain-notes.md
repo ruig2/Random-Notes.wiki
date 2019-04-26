@@ -19,3 +19,11 @@ Instead of the Bitcoin transaction log, this paper focuses on the **relationship
 1) the connections between one exchange and another;
 2) how the historical ranking of one exchange changes over time;
 3) how many bitcoins it sends to and receives from other exchanges.
+
+# Bitcoin Client
+
+You need a Bitcoin client to download Bitcoin blocks or transaction logs and to pay others. Sometimes it is called Bitcoin wallet.
+
+* Full client: [Bitcoin Core](https://bitcoincore.org/). The information of all full blocks is said to be more than **200 GB**, which is not affordable to my poor MacBook 2015.
+
+* Light client: [Bitcoinj](https://bitcoinj.github.io/) seems to be the right one. It's in Java, it's light and it's powerful. It provides examples of block downloading and so on. Perhaps it is more suitable for Bitcoin data analysis purpose.

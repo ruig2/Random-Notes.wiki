@@ -41,11 +41,30 @@ Future works of the paper:
 
 It focuses on one block of transactions, and maybe it can be extended to across multiple blocks to track the transactions on the same account.
 
+# To-read list
 ## An Analysis of Anonymity in the Bitcoin System
 
 Paper Link: https://link.springer.com/chapter/10.1007/978-1-4614-4139-7_10
 
-ToDo
+## BitConduite: Visualizing and Analyzing Activity on the Bitcoin Network
+
+Paper Link: https://hal.inria.fr/hal-01528605/
+
+## Bitconeview: visualization of flows in the bitcoin transaction graph
+
+Paper Link: https://ieeexplore.ieee.org/abstract/document/7312773
+
+## BitIodine: Extracting Intelligence from the Bitcoin Network
+
+https://link.springer.com/chapter/10.1007/978-3-662-45472-5_29
+
+## Detecting artificial behaviours in the Bitcoin users graph
+
+https://www.sciencedirect.com/science/article/pii/S2468696417300836
+
+## Analyzing the Bitcoin Network: The First Four Years
+
+https://www.mdpi.com/1999-5903/8/1/7/htm
 
 # Other notes
 ## Bitcoin Client

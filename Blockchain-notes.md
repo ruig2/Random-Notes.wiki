@@ -1,11 +1,13 @@
-# Bitwise Asset Management - Presentation to the U.S. Securities and Exchange Commission
+# Papers and reports
+
+## Bitwise Asset Management - Presentation to the U.S. Securities and Exchange Commission
 It claims 95% of the reported Bitcoin trade volume is fake.
 
 * Full Report of the above topic: https://www.sec.gov/comments/sr-nysearca-2019-01/srnysearca201901-5164833-183434.pdf
 * An Interview about the report on Youtube: https://www.youtube.com/watch?v=bPA79Swcz7k&t=364s
 
 
-# BitExTract: Interactive Visualization for Extracting Bitcoin Exchange Intelligence
+## BitExTract: Interactive Visualization for Extracting Bitcoin Exchange Intelligence
 
 April 19, 2019
 
@@ -39,8 +41,14 @@ Future works of the paper:
 
 It focuses on one block of transactions, and maybe it can be extended to across multiple blocks to track the transactions on the same account.
 
+## An Analysis of Anonymity in the Bitcoin System
 
-# Bitcoin Client
+Paper Link: https://link.springer.com/chapter/10.1007/978-1-4614-4139-7_10
+
+ToDo
+
+# Other notes
+## Bitcoin Client
 
 You need a Bitcoin client to download Bitcoin blocks or transaction logs and to pay others. Sometimes it is called Bitcoin wallet.
 

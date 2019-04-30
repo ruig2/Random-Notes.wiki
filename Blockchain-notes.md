@@ -67,10 +67,15 @@ https://www.sciencedirect.com/science/article/pii/S2468696417300836
 https://www.mdpi.com/1999-5903/8/1/7/htm
 
 # Other notes
-## Bitcoin Client
+## Data collection
+### Bitcoin Client
 
 You need a Bitcoin client to download Bitcoin blocks or transaction logs and to pay others. Sometimes it is called Bitcoin wallet.
 
 * Full client: [Bitcoin Core](https://bitcoincore.org/). The information of all full blocks is said to be more than **200 GB**, which is not affordable to my poor MacBook 2015.
 
 * Light client: [Bitcoinj](https://bitcoinj.github.io/) seems to be the right one. It's in Java, it's light and it's powerful. It provides examples of block downloading and so on. Perhaps it is more suitable for Bitcoin data analysis purpose.
+
+### Exchange address lookup
+
+[WalletExplorer.com](https://walletexplorer.com/)

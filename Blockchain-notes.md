@@ -66,6 +66,10 @@ https://www.sciencedirect.com/science/article/pii/S2468696417300836
 
 https://www.mdpi.com/1999-5903/8/1/7/htm
 
+# ToDo List
+
+* Check the trades of the top 100 rich accounts at https://bitinfocharts.com/top-100-richest-bitcoin-addresses.html
+
 # Other notes
 ## Data collection
 ### Bitcoin Client

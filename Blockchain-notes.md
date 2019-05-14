@@ -22,7 +22,7 @@ Instead of the Bitcoin transaction log, this paper focuses on the **relationship
 2) how the historical ranking of one exchange changes over time;
 3) how many bitcoins it sends to and receives from other exchanges.
 
-Visualizing Dynamic Bitcoin Transaction Patterns
+## Visualizing Dynamic Bitcoin Transaction Patterns
 Paper link: https://www.liebertpub.com/doi/pdf/10.1089/big.2015.0056
 
 Demo link: https://imperialcollegelondon.app.box.com/v/bitcoinVis
